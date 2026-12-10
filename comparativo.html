@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SR3D — Por que trocar de site</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--preto:#07080a;--grafite:#14171b;--brasa:#ff6a1a;--osso:#efe9df;--fraco:rgba(239,233,223,.64);--linha:rgba(239,233,223,.14);--display:"Archivo","Arial Narrow",sans-serif;--texto:"Manrope",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--preto);color:var(--osso);font:400 17px/1.6 var(--texto);-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+.label{font:600 12px/1.3 var(--texto);letter-spacing:.22em;text-transform:uppercase;color:var(--brasa);display:inline-flex;align-items:center;gap:10px}
+.label::before{content:"";width:22px;height:2px;background:currentColor}
+h1,h2,h3{font-family:var(--display);font-stretch:72%;font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.01em}
+header{padding:clamp(64px,9vw,120px) 0 clamp(48px,6vw,80px);border-bottom:1px solid var(--linha)}
+h1{font-size:clamp(46px,8vw,112px);margin:24px 0 32px}
+h1 span,h2 span{color:var(--brasa)}
+.lead{font-size:clamp(18px,1.5vw,21px);font-weight:300;color:var(--fraco);max-width:56ch}
+section{padding:clamp(56px,8vw,104px) 0;border-bottom:1px solid var(--linha)}
+h2{font-size:clamp(34px,5vw,64px);margin:20px 0 40px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.num{padding:32px 28px;border:1px solid var(--linha);border-radius:6px}
+.num b{display:block;font:900 clamp(56px,7vw,96px)/.85 var(--display);font-stretch:64%;color:var(--brasa)}
+.num h3{font-size:22px;font-stretch:85%;font-weight:800;margin:20px 0 10px;line-height:1.05}
+.num p{font-size:15px;color:var(--fraco)}
+.peso{margin-top:16px;padding:32px 28px;border:1px solid var(--linha);border-radius:6px}
+.peso .l{display:grid;grid-template-columns:150px 1fr 90px;gap:16px;align-items:center;padding:10px 0;font-size:15px}
+.peso .l i{display:block;height:14px;border-radius:2px;background:rgba(239,233,223,.3)}
+.peso .l.nos i{background:var(--brasa);width:3.1%;min-width:8px}
+.peso .l b{font:800 20px/1 var(--display);font-stretch:80%;text-align:right}
+.peso p{margin-top:14px;font-size:14px;color:var(--fraco)}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;vertical-align:top;padding:22px 20px 22px 0;border-top:1px solid var(--linha);font-size:16px}
+th{font:600 12px/1.3 var(--texto);letter-spacing:.2em;text-transform:uppercase;color:var(--fraco);border-top:0;padding-top:0}
+th:last-child{color:var(--brasa)}
+td:first-child{width:22%;font:800 19px/1.1 var(--display);font-stretch:85%;text-transform:uppercase}
+td:nth-child(2){width:36%;color:var(--fraco)}
+td:last-child{padding-right:0}
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:p}
+.passos div{padding:28px;background:var(--grafite);border-radius:6px;counter-increment:p}
+.passos div::before{content:"0" counter(p);font:700 13px/1 var(--texto);letter-spacing:.18em;color:var(--brasa)}
+.passos h3{font-size:22px;font-stretch:85%;font-weight:800;margin:16px 0 10px;line-height:1.05}
+.passos p{font-size:15px;color:var(--fraco)}
+footer{padding:40px 0 64px;font-size:13px;color:var(--fraco)}
+footer p+p{margin-top:8px}
+@media(max-width:800px){.nums,.passos{grid-template-columns:1fr}.peso .l{grid-template-columns:96px 1fr 70px}
+  table,tbody,tr,td{display:block;width:100%!important}thead{display:none}tr{border-top:1px solid var(--linha);padding:20px 0}td{border:0;padding:0 0 10px}
+  td:nth-child(2)::before{content:"Hoje · "}td:last-child::before{content:"Novo · ";color:var(--brasa);font-weight:700}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="label">SR3D · Diagnóstico do site atual</span>
+  <h1>O método é bom.<br><span>O site não acompanha.</span></h1>
+  <p class="lead">Analisamos o doresnacoluna.com.br em 10/12/2026, do jeito que ele chega para quem clica no link da bio. O conteúdo é sólido. O que está custando venda é a forma como ele é entregue.</p>
+</div></header>
+
+<section><div class="wrap">
+  <span class="label">O que encontramos</span>
+  <h2>Três pontos que <span>pesam na venda.</span></h2>
+  <div class="nums">
+    <div class="num"><b>10</b><h3>dias de oferta vencida no ar</h3><p>A página ainda anuncia a Black Friday “até segunda, 30/11”. O prazo aparece 5 vezes. Para quem chega hoje, a mensagem é de página abandonada, e a urgência virou desconfiança.</p></div>
+    <div class="num"><b>14,9</b><h3>MB só de imagens</h3><p>São 62 arquivos. Quatro deles são PNG de cerca de 2 MB cada, incluindo o retrato do Paulo. O público vem do Instagram, no celular e no 4G.</p></div>
+    <div class="num"><b>0</b><h3>menções aos 136 mil seguidores</h3><p>A maior prova de autoridade do Paulo não aparece no site. Quem chega por anúncio ou indicação não fica sabendo do tamanho da audiência.</p></div>
+  </div>
+  <div class="peso">
+    <div class="l"><span>Site atual</span><i></i><b>14,9 MB</b></div>
+    <div class="l nos"><span>Site novo</span><i></i><b>0,46 MB</b></div>
+    <p>Peso total das imagens da página. O site novo carrega cerca de 32 vezes menos dados para mostrar mais impacto visual.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <span class="label">Lado a lado</span>
+  <h2>O que muda <span>na prática.</span></h2>
+  <table>
+    <thead><tr><th></th><th>Hoje</th><th>Site novo</th></tr></thead>
+    <tbody>
+      <tr><td>Primeira impressão</td><td>Layout claro de construtor automático (Lovable), com cara de modelo pronto. Poderia ser de qualquer infoproduto.</td><td>Identidade própria: preto, laranja e osso, tirados da própria imagem do método. Paulo em destaque, com presença de marca esportiva.</td></tr>
+      <tr><td>Oferta</td><td>Black Friday vencida desde 30/11, ainda com contagem de prazo.</td><td>Oferta limpa, sem data presa. Preço, garantia de 30 dias e o que está incluso em um único cartão.</td></tr>
+      <tr><td>Autoridade</td><td>Cita 2009 e +5 mil alunos. Não usa o Instagram como prova.</td><td>2009, +5 mil alunos e 136 mil seguidores logo na primeira tela, e de novo na seção do Paulo.</td></tr>
+      <tr><td>Explicação do método</td><td>Blocos de texto e cards em sequência, 16 seções no mesmo ritmo.</td><td>A coluna em 3D acende região por região conforme a pessoa rola: cervical, torácica, lombar. A primeira semana vira uma linha do tempo.</td></tr>
+      <tr><td>Caminho até a compra</td><td>Botões espalhados ao longo de uma página longa.</td><td>Botão de compra sempre visível no celular, acompanhando a rolagem, e chamadas nos pontos de decisão.</td></tr>
+      <tr><td>Celular</td><td>Imagens pesadas para a conexão de quem vem do Instagram.</td><td>Pensado primeiro para o celular. Três imagens otimizadas, texto grande e legível.</td></tr>
+      <tr><td>Independência</td><td>Preso à plataforma em que foi gerado.</td><td>Arquivo próprio, hospeda em qualquer lugar, sem mensalidade de construtor. O checkout da Kiwify continua o mesmo.</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section><div class="wrap">
+  <span class="label">O que não muda</span>
+  <h2>Troca <span>sem risco.</span></h2>
+  <div class="passos">
+    <div><h3>Mesmo conteúdo</h3><p>Promessa, três mecanismos, primeira semana, depoimentos, avisos de saúde e dúvidas: tudo foi mantido com as palavras do Paulo.</p></div>
+    <div><h3>Mesmo checkout</h3><p>Os botões levam para o mesmo link da Kiwify. Nada muda na venda, no pagamento ou na entrega do acesso.</p></div>
+    <div><h3>Mesmo endereço</h3><p>O site novo entra no doresnacoluna.com.br. O link da bio e os anúncios continuam funcionando, com o pixel de anúncios migrado junto.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Medições feitas em 10/12/2026 na página inicial pública do site atual: contagem de arquivos de imagem e soma dos tamanhos informados pelo servidor.</p>
+  <p>As fotos do site novo são de demonstração e podem ser trocadas por um ensaio do Paulo.</p>
+</div></footer>
+</body>
+</html>
